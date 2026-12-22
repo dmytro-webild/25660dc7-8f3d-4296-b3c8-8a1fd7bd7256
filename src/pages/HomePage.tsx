@@ -81,9 +81,9 @@ export default function HomePage() {
         <HeroTwinCarStage
           cars={[
             {
-              title: "Born at",
-              titleMuted: "330 km/h",
-              description: "The 911 Turbo S. Six cylinders behind you, two turbochargers, and a car you could drive to work on Monday."
+              title: "MOBILE MAZDA",
+              titleMuted: "SPECIALIST TECH",
+              description: "Dealer-grade M-MDS diagnostics, scheduled logbook servicing, and expert mechanical repairs delivered directly to your home or office driveway."
             },
             {
               title: "Born at",
