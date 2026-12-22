@@ -6,9 +6,9 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col text-foreground">
       <header data-webild-section="Header">
         <NavbarStudioWordmark
-          brand="TWO"
+          brand="MSMT"
           brandMark="/"
-          brandEnd="300"
+          brandEnd="INDEPENDENT MAZDA SPECIALIST"
           href="#hero"
         />
       </header>
